@@ -58,4 +58,4 @@ Here are some ideas to expand and improve the project:
 
 ## Credits
 
-Project developed as part of the Boot.dev course.
+Project developed as part of the [Boot.dev](https://boot.dev) course
