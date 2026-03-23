@@ -1,0 +1,14 @@
+
+> pokedex@1.0.0 dev
+> npx tsc && node dist/main.js
+
+Pokedex > Your Pokedex is empty.
+Pokedex > you have not caught that pokemon
+Pokedex > Throwing a Pokeball at pidgey...
+pidgey was caught!
+Pokedex > Throwing a Pokeball at charizard...
+charizard was caught!
+Pokedex > Your Pokedex:
+ - pidgey
+ - charizard
+Pokedex > Closing the Pokedex... Goodbye!
